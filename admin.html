@@ -805,7 +805,7 @@
   <!-- SCRIPTS -->
   <script src="config.js"></script>
   <script src="assets/js/projects-data.js"></script>
-  <script src="assets/js/reviews-data.js"></script>
+  <script src="assets/js/reviews-data.js?v=20261130"></script>
 
   <script>
     (function() {
@@ -1481,6 +1481,9 @@
 
       document.addEventListener('visibilitychange', function() {
         if (document.visibilityState === 'visible' && isAuthed()) {
+          if (window.SSS_REVIEWS && typeof window.SSS_REVIEWS.syncFromCloud === 'function') {
+            window.SSS_REVIEWS.syncFromCloud();
+          }
           renderAdminReviews();
           renderCustomGrid();
         }
@@ -1488,6 +1491,9 @@
 
       window.addEventListener('focus', function() {
         if (isAuthed()) {
+          if (window.SSS_REVIEWS && typeof window.SSS_REVIEWS.syncFromCloud === 'function') {
+            window.SSS_REVIEWS.syncFromCloud();
+          }
           renderAdminReviews();
         }
       });

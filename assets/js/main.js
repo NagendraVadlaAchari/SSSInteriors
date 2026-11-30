@@ -775,6 +775,11 @@
 
   window.addEventListener('sss-reviews-updated', function() {
     renderCustomerReviews(currentActiveReviewFilter);
+    const pendingBtn = document.getElementById('rf-btn-pending');
+    if (pendingBtn && window.SSS_REVIEWS && typeof window.SSS_REVIEWS.getPendingReviews === 'function') {
+      const pCount = window.SSS_REVIEWS.getPendingReviews().length;
+      pendingBtn.innerHTML = `<i class="fas fa-hourglass-half"></i> Pending (${pCount})`;
+    }
   });
 
   // Filter Buttons on reviews.html if present

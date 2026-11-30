@@ -128,7 +128,7 @@
             return copy;
           });
           if (updated) {
-            saveAllReviews(normalized);
+            saveAllReviews(normalized, true);
           }
           return normalized;
         }
@@ -137,8 +137,8 @@
       console.warn('Error reading reviews from localStorage:', e);
     }
 
-    // Default initialization
-    saveAllReviews(DEFAULT_VERIFIED_REVIEWS);
+    // Default initialization (local only; never overwrite cloud with defaults)
+    saveAllReviews(DEFAULT_VERIFIED_REVIEWS, true);
     return DEFAULT_VERIFIED_REVIEWS.map(r => ({ ...r }));
   }
 
@@ -165,6 +165,28 @@
     } catch (e) {}
   }
 
+  let cloudQueue = Promise.resolve();
+
+  async function fetchCloudList() {
+    const url = getCloudUrl();
+    if (!url || typeof fetch !== 'function') return null;
+    try {
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (Array.isArray(data)) {
+        return data.filter(Boolean);
+      }
+      if (data && typeof data === 'object') {
+        return Object.values(data).filter(Boolean);
+      }
+      return [];
+    } catch (e) {
+      console.warn('Cloud review fetch failed:', e);
+      return null;
+    }
+  }
+
   async function pushToCloud(reviews) {
     const url = getCloudUrl();
     if (!url || typeof fetch !== 'function') return false;
@@ -181,25 +203,26 @@
     }
   }
 
+  function mutateCloud(mutatorFn) {
+    if (!getCloudUrl() || typeof fetch !== 'function') return Promise.resolve(false);
+    cloudQueue = cloudQueue.then(async () => {
+      const remoteList = await fetchCloudList();
+      const baseList = (remoteList && remoteList.length > 0) ? remoteList : getAllReviews();
+      const nextList = mutatorFn(baseList.map(r => ({ ...r })));
+      saveAllReviews(nextList, true);
+      return await pushToCloud(nextList);
+    }).catch(e => {
+      console.warn('Cloud review mutation failed:', e);
+      return false;
+    });
+    return cloudQueue;
+  }
+
   async function syncFromCloud() {
-    const url = getCloudUrl();
-    if (!url || typeof fetch !== 'function') return null;
-    try {
-      const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) return null;
-      const data = await res.json();
-      let remoteList = [];
-      if (Array.isArray(data)) {
-        remoteList = data.filter(Boolean);
-      } else if (data && typeof data === 'object') {
-        remoteList = Object.values(data).filter(Boolean);
-      }
-      if (remoteList.length > 0) {
-        saveAllReviews(remoteList, true);
-        return remoteList;
-      }
-    } catch (e) {
-      console.warn('Cloud review sync failed:', e);
+    const remoteList = await fetchCloudList();
+    if (remoteList && remoteList.length > 0) {
+      saveAllReviews(remoteList, true);
+      return remoteList;
     }
     return null;
   }
@@ -232,9 +255,20 @@
     const list = getAllReviews();
     const target = list.find(r => String(r.id) === String(id));
     if (target) {
+      const acceptedAt = new Date().toISOString();
       target.status = 'approved';
-      target.acceptedAt = new Date().toISOString();
-      saveAllReviews(list);
+      target.acceptedAt = acceptedAt;
+      saveAllReviews(list, true);
+      mutateCloud(remoteList => {
+        const item = remoteList.find(r => String(r.id) === String(id));
+        if (item) {
+          item.status = 'approved';
+          item.acceptedAt = acceptedAt;
+        } else {
+          remoteList.unshift({ ...target });
+        }
+        return remoteList;
+      });
       return target;
     }
     return null;
@@ -245,7 +279,12 @@
     const target = list.find(r => String(r.id) === String(id));
     if (target) {
       target.status = 'pending';
-      saveAllReviews(list);
+      saveAllReviews(list, true);
+      mutateCloud(remoteList => {
+        const item = remoteList.find(r => String(r.id) === String(id));
+        if (item) item.status = 'pending';
+        return remoteList;
+      });
       return target;
     }
     return null;
@@ -254,7 +293,8 @@
   function deleteReview(id) {
     const list = getAllReviews();
     const updated = list.filter(r => String(r.id) !== String(id));
-    saveAllReviews(updated);
+    saveAllReviews(updated, true);
+    mutateCloud(remoteList => remoteList.filter(r => String(r.id) !== String(id)));
     return updated;
   }
 
@@ -272,7 +312,13 @@
       status: isApproved ? 'approved' : 'pending'
     };
     list.unshift(newRev);
-    saveAllReviews(list);
+    saveAllReviews(list, true);
+    mutateCloud(remoteList => {
+      if (!remoteList.some(r => String(r.id) === String(newRev.id))) {
+        remoteList.unshift({ ...newRev });
+      }
+      return remoteList;
+    });
     return newRev;
   }
 
@@ -311,7 +357,13 @@
       status: 'pending'
     };
     list.unshift(imported);
-    saveAllReviews(list);
+    saveAllReviews(list, true);
+    mutateCloud(remoteList => {
+      if (!remoteList.some(r => String(r.id) === String(imported.id))) {
+        remoteList.unshift({ ...imported });
+      }
+      return remoteList;
+    });
     return imported;
   }
 
