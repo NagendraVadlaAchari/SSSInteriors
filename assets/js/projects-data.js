@@ -50,6 +50,160 @@
       image: 'assets/images/projects/living-room/living-room-02.jpg',
       featured: false
     },
+    // --- Karunakar Reddy Residence (Living, Drawing, Dining & Pooja) ---
+    {
+      id: 'kr-drawing-01',
+      category: 'living',
+      title: 'Arched Botanical TV Wall & Buddha Niche',
+      sub: 'Drawing Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-drawing-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-drawing-02',
+      category: 'living',
+      title: 'Bespoke Double Wooden Doors & Drawing Hall',
+      sub: 'Drawing Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-drawing-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-drawing-03',
+      category: 'living',
+      title: 'Pastel Lounge Seating & Hanging Pendants',
+      sub: 'Drawing Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-drawing-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-living-01',
+      category: 'living',
+      title: 'Backlit Marble Circle Feature Wall & Lounge',
+      sub: 'Living Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-living-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-living-02',
+      category: 'living',
+      title: 'Fluted Wood Paneling & Tan Velvet Sofa',
+      sub: 'Living Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-living-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-living-03',
+      category: 'living',
+      title: 'Statuario Marble TV Unit & Glass Display',
+      sub: 'Living Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-living-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-living-04',
+      category: 'living',
+      title: 'Wood-Framed Coffered Ceiling & Partition',
+      sub: 'Living Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-living-04.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-dining-01',
+      category: 'living',
+      title: 'Honeycomb Ceiling & 6-Seater Luxury Dining',
+      sub: 'Dining Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-dining-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-dining-02',
+      category: 'living',
+      title: 'Beveled Mirror Wall & Breakfast Counter',
+      sub: 'Dining & Pooja • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-dining-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-dining-03',
+      category: 'living',
+      title: 'CNC Honeycomb False Ceiling & Ring Chandelier',
+      sub: 'Dining Ceiling • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-dining-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-pooja-01',
+      category: 'living',
+      title: 'Wave-Textured Pooja Mandir & Crystal Chandelier',
+      sub: 'Pooja Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-pooja-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-pooja-02',
+      category: 'living',
+      title: 'Carved Mandala Wall & Ganesha Pooja Sanctuary',
+      sub: 'Pooja Room • Karunakar Reddy Residence',
+      image: 'assets/images/projects/living-room/karunakar-pooja-02.jpg',
+      featured: false
+    },
+    // --- Srinivas Residence (Drawing, Living, Dining & Pooja) ---
+    {
+      id: 'sr-drawing-01',
+      category: 'living',
+      title: 'Backlit Golden Onyx Wall & Buddha Console',
+      sub: 'Drawing Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-drawing-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-drawing-02',
+      category: 'living',
+      title: 'Wainscoted Foyer, Wall Art & Metal Bird Decor',
+      sub: 'Drawing Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-drawing-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-living-01',
+      category: 'living',
+      title: 'Marble TV Feature Wall & Glass Display Cabinet',
+      sub: 'Living Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-living-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-living-02',
+      category: 'living',
+      title: 'Emerald Sofa, Fluted Wood & Metal Partition',
+      sub: 'Living Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-living-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-pooja-01',
+      category: 'living',
+      title: 'Fluted Glass Pooja Entrance & Breakfast Bar',
+      sub: 'Pooja & Dining • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-pooja-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-pooja-02',
+      category: 'living',
+      title: 'Carved Wood Panel Pooja & Crystal Chandelier',
+      sub: 'Pooja Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-pooja-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-dining-01',
+      category: 'living',
+      title: 'Crockery Display, Coffered Ceiling & 6-Seater Dining',
+      sub: 'Dining Room • Srinivas Residence',
+      image: 'assets/images/projects/living-room/srinivas-dining-01.jpg',
+      featured: false
+    },
 
     // === 2. BEDROOMS & PRIVATE SUITES (Genuine Master Bedrooms Only) ===
     {
@@ -92,6 +246,296 @@
       image: 'assets/images/projects/bedroom/bedroom-corner-01.jpg',
       featured: false
     },
+    // --- Karunakar Reddy Residence (Master, Daughter & Guest Bedrooms) ---
+    {
+      id: 'kr-master-01',
+      category: 'bedroom',
+      title: 'Four-Poster Canopy Master Suite & Window Seat',
+      sub: 'Master Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-02',
+      category: 'bedroom',
+      title: 'Tropical Mural Headboard & Canopy Bed',
+      sub: 'Master Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-03',
+      category: 'bedroom',
+      title: 'Marble TV Console & Built-In Window Bench',
+      sub: 'Master Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-04',
+      category: 'bedroom',
+      title: 'Wood-Trimmed Accent Wall & Sliding Door',
+      sub: 'Master Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-04.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-05',
+      category: 'bedroom',
+      title: 'Master Walk-In Wardrobe & Fluted Dressing',
+      sub: 'Walk-In Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-05.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-06',
+      category: 'bedroom',
+      title: 'Walk-In Dressing Vanity & Drawer Unit',
+      sub: 'Walk-In Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-06.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-07',
+      category: 'bedroom',
+      title: 'Full-Length Walk-In Wardrobe Corridor',
+      sub: 'Walk-In Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-07.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-master-08',
+      category: 'bedroom',
+      title: 'Backlit Cove False Ceiling — Master Suite',
+      sub: 'Master Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-master-08.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-01',
+      category: 'bedroom',
+      title: 'Royal Blue Bed & Arched Botanical Niche',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-02',
+      category: 'bedroom',
+      title: 'Textured Wardrobe & Backlit Arch Wall',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-03',
+      category: 'bedroom',
+      title: 'Bespoke Study Desk & Circular Wall Shelves',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-04',
+      category: 'bedroom',
+      title: 'Backlit Arch Vanity Mirror & Dressing',
+      sub: 'Daughter Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-04.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-05',
+      category: 'bedroom',
+      title: 'Geometric Ceiling Walk-In Closet & Shelving',
+      sub: 'Daughter Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-05.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-06',
+      category: 'bedroom',
+      title: 'Rounded Cove Ceiling — Daughter Suite',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-06.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-guest-01',
+      category: 'bedroom',
+      title: 'Damask Feature Wall & Glass Sliding Wardrobe',
+      sub: 'Guest Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-guest-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-guest-02',
+      category: 'bedroom',
+      title: 'Floating Study Console & Tinted Wardrobe',
+      sub: 'Guest Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-guest-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-guest-03',
+      category: 'bedroom',
+      title: 'Minimalist Twin Doors & Abstract Wall Art',
+      sub: 'Guest Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-guest-03.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-guest-04',
+      category: 'bedroom',
+      title: 'Grooved Gypsum Ceiling — Guest Suite',
+      sub: 'Guest Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-guest-04.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-07',
+      category: 'bedroom',
+      title: 'Blush Coral Bed & Arched Botanical Niche',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-07.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-08',
+      category: 'bedroom',
+      title: 'Blush Coral Bed, Study Desk & Circular Shelves',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-08.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-09',
+      category: 'bedroom',
+      title: 'Fluted Study Desk & Textured Wardrobe View',
+      sub: 'Daughter Bedroom • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-09.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-10',
+      category: 'bedroom',
+      title: 'Half-Moon Backlit Mirror & Fluted Dressing',
+      sub: 'Daughter Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-10.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-daughter-11',
+      category: 'bedroom',
+      title: 'Warm Wood Walk-In Closet & Glass Display',
+      sub: 'Daughter Wardrobe • Karunakar Reddy Residence',
+      image: 'assets/images/projects/bedroom/karunakar-daughter-11.jpg',
+      featured: false
+    },
+    // --- Srinivas Residence (Master, Guest & Daughter Bedrooms) ---
+    {
+      id: 'sr-master-01',
+      category: 'bedroom',
+      title: 'Navy Upholstered Bed, Glossy Wardrobe & Window Bench',
+      sub: 'Master Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-master-02',
+      category: 'bedroom',
+      title: 'Dark Marble TV Wall & Built-In Window Seating',
+      sub: 'Master Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-master-03',
+      category: 'bedroom',
+      title: 'Gold Starburst Wall Accent & Navy Master Bed',
+      sub: 'Master Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-03.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-master-04',
+      category: 'bedroom',
+      title: 'Master Walk-In Closet Vanity Drawers & Wood Door',
+      sub: 'Walk-In Closet • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-04.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-master-05',
+      category: 'bedroom',
+      title: 'Brass-Inlaid White Wardrobe & Fluted Wall',
+      sub: 'Walk-In Closet • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-05.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-master-06',
+      category: 'bedroom',
+      title: 'Walk-In Closet Mirror Corridor & Cove Lighting',
+      sub: 'Walk-In Closet • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-master-06.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-guest-01',
+      category: 'bedroom',
+      title: 'Tan Tufted Headboard, Grey Wardrobe & Window Bench',
+      sub: 'Guest Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-guest-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-guest-02',
+      category: 'bedroom',
+      title: 'Pastel Wainscoted Guest Suite & Sculptural Sconce',
+      sub: 'Guest Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-guest-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-daughter-01',
+      category: 'bedroom',
+      title: 'Olive Green Arched Bed & Built-In Study Desk',
+      sub: 'Daughter Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-daughter-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-daughter-02',
+      category: 'bedroom',
+      title: 'Paneled Accent Wall & Olive Arched Headboard',
+      sub: 'Daughter Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-daughter-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-daughter-03',
+      category: 'bedroom',
+      title: 'Fluted Glass Study Cabinets & Herringbone Floor',
+      sub: 'Daughter Bedroom • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-daughter-03.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-daughter-04',
+      category: 'bedroom',
+      title: 'Organic Wavy Full-Length Mirror & Dressing',
+      sub: 'Daughter Walk-In Closet • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-daughter-04.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-daughter-05',
+      category: 'bedroom',
+      title: 'Beige Walk-In Wardrobe & Backlit Glass Display',
+      sub: 'Daughter Walk-In Closet • Srinivas Residence',
+      image: 'assets/images/projects/bedroom/srinivas-daughter-05.jpg',
+      featured: false
+    },
 
     // === 3. MODULAR KITCHENS (Multiple High-End Showcases) ===
     {
@@ -124,6 +568,64 @@
       title: 'Chef-Grade Luxury Parallel Kitchen Layout',
       sub: 'Kitchen • Parallel Modular',
       image: 'assets/images/projects/kitchen/kitchen-luxury-04.jpg',
+      featured: false
+    },
+    // --- Karunakar Reddy Residence (Kitchen & Pooja Entrance) ---
+    {
+      id: 'kr-kitchen-01',
+      category: 'kitchen',
+      title: 'Lotus Etched Pooja Door & Open Kitchen View',
+      sub: 'Kitchen & Pooja • Karunakar Reddy Residence',
+      image: 'assets/images/projects/kitchen/karunakar-kitchen-01.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-kitchen-02',
+      category: 'kitchen',
+      title: 'Sage Green Modular Kitchen & Planter Island',
+      sub: 'Modular Kitchen • Karunakar Reddy Residence',
+      image: 'assets/images/projects/kitchen/karunakar-kitchen-02.jpg',
+      featured: false
+    },
+    {
+      id: 'kr-kitchen-03',
+      category: 'kitchen',
+      title: 'L-Shaped Sage Green & Marble Backsplash Kitchen',
+      sub: 'Modular Kitchen • Karunakar Reddy Residence',
+      image: 'assets/images/projects/kitchen/karunakar-kitchen-03.jpg',
+      featured: false
+    },
+    // --- Srinivas Residence (Modular Kitchen) ---
+    {
+      id: 'sr-kitchen-01',
+      category: 'kitchen',
+      title: 'Glossy Grey L-Shape Modular Kitchen & Marble Backsplash',
+      sub: 'Modular Kitchen • Srinivas Residence',
+      image: 'assets/images/projects/kitchen/srinivas-kitchen-01.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-kitchen-02',
+      category: 'kitchen',
+      title: 'Tall Appliance Unit, Cane Drawers & Open Dining View',
+      sub: 'Modular Kitchen • Srinivas Residence',
+      image: 'assets/images/projects/kitchen/srinivas-kitchen-02.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-kitchen-03',
+      category: 'kitchen',
+      title: 'Marble Waterfall Breakfast Island & Pooja Door',
+      sub: 'Modular Kitchen • Srinivas Residence',
+      image: 'assets/images/projects/kitchen/srinivas-kitchen-03.jpg',
+      featured: false
+    },
+    {
+      id: 'sr-kitchen-04',
+      category: 'kitchen',
+      title: 'Straight Glossy Grey Kitchen & Black Chimney',
+      sub: 'Modular Kitchen • Srinivas Residence',
+      image: 'assets/images/projects/kitchen/srinivas-kitchen-04.jpg',
       featured: false
     },
 
